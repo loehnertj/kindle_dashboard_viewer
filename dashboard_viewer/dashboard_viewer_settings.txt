@@ -6,3 +6,7 @@ sleeptime=300
 # URL from which to download the image.
 # Should deliver a PNG image in the device's native resolution, 8-bit grayscale.
 url="http://192.168.1.24:5000"
+
+# Write log entries for regular events (image download, etc?)
+# Turn this off for continuous operation, otherwise the logfile will grow without limits.
+debugmode=0
