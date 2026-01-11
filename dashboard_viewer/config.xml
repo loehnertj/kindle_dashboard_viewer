@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension>
+	<information>
+	<information>
+        <name>Dashboard Viewer</name>
+        <version>1.0</version>
+        <author>Johannes Loehnert</author>
+        <id>DASHBOARD-VIEWER</id>
+    </information>
+	</information>
+	<menus>
+		<menu type="json" dynamic="true">menu.json</menu>
+	</menus>
+</extension>

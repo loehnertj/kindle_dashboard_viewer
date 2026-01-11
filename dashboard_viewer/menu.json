@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "name": "Dashboard Viewer",
+      "items": [
+        {
+          "name": "Start",
+          "action": "/bin/sh bin/start.sh"
+        },
+        {
+          "name": "Stop",
+          "action": "pkill -f dashboard_viewer.sh",
+          "exitmenu": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# This file is sourced using sh. It defines shell variables:
+    
+# How long to wait between updates, in seconds
+sleeptime=300
+
+# URL from which to download the image.
+# Should deliver a PNG image in the device's native resolution, 8-bit grayscale.
+url="http://192.168.1.24:5000"
